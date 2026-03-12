@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 2, 2);
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 20%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+
+}
+.container{
+    padding: 0px 50px;
+}
+nav a:hover{
+    color: aquamarine;
+}
+nav clique aqui:hover{
+    color:aquamarine
+    
+}
